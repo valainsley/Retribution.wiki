@@ -5,7 +5,7 @@
 
 **Archetype:** Stance (Rushdown/grappler)
 
-##Scarlet Stinger
+## Scarlet Stinger
 **Description:** A disgraced vigilante who fights with sticks.
 
 **Bio:** Once a beloved hero, now living in disgrace, Scarlet Stinger longs to return to the glory days but refuses to give in to corporate super-heroism. When they are approached by their old partner Vaewulf, they are given an offer they can’t refuse: defeat Samael together to become real heroes, and a team, once again.
