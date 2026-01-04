@@ -1,7 +1,7 @@
 ## Pre-production
 * Learning GML code
 * Writing
-* * Overarching plot
+ * Overarching plot
 * > Character bios
 * > Arcade endings
 * > Cutscenes
