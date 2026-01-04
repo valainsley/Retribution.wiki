@@ -17,4 +17,5 @@ WIP game design document available [here](https://app.milanote.com/1Vs8771K6BAWf
 * Raspberry Pi (Arcade)
 
 ## Quick Links
-* 
+* [Characters](https://github.com/valainsley/Retribution/wiki/Characters)
+* [Roadmap]
