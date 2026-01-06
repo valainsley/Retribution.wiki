@@ -60,6 +60,7 @@
     * Program arcade ladder
     * Program scoring system and bonuses
     * Netcode (?)
+    * Mod support (?)
 * DEV LOGS
 
 ## Post-production
