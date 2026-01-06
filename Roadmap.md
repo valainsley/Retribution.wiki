@@ -39,6 +39,7 @@
         * Liquid latex
         * Scar wax
         * Pros-aide/spirit gum
+    * Props
 * Live-action actor shoots
     * Hire actors
         * Ideally, people with experience in character and screen acting, dance, and/or martial arts
@@ -58,7 +59,7 @@
     * Program characters' individual movesets
     * Program arcade ladder
     * Program scoring system and bonuses
-    * Netcode?
+    * Netcode (?)
 * DEV LOGS
 
 ## Post-production
@@ -77,15 +78,16 @@
         * Teaser trailer
         * Gameplay trailer(s)
         * Launch trailer
-    * Pre-order bonuses?
+    * Pre-order bonuses (?)
 * Publicity/hype
     * Submit trailers to IGN
     * Live streams
     * Convention exhibitions
-    * Reddit AMA?
-    * GameInformer ad spot?
+    * Reddit AMA (?)
+    * GameInformer ad spot (?)
 * Submit console builds to distributors
 * Drop game
+* Launch party
 * Profit
 
 
