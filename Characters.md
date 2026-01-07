@@ -60,3 +60,10 @@
 **Bio:** Condemned by the gods, Earth's guardian angel Samael no longer has any sense of purpose or status. Blaming the humans for ruining his eternal life, he decides to obliterate the Earth unless one human can kill him within 7 days.
 
 **Archetype:** Shapeshifter
+
+## R (HIDDEN/BONUS CHARACTER)
+**Description:** A tall, slender creature that can hardly be described.
+
+**Bio:** The veil begins to splinter. Wicked forces manifest in flesh. The decay of humanity gives me shape. I am born. Are you prepared for what's to come?
+
+**Archetype:** Zoner.
